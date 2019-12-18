@@ -13,8 +13,8 @@ Basic research is documented
   - The software provides easy access to output data through xarray (implemented as of v0.2.0)
 
 - Potential interested users are identified
-  - The `growin` software package (in development) uses the output from `sami2py` to calculate Rayleigh-Taylor Instability growth rates for a given ionosphere
-  - We have spoken to several researchers interested in looking at modifications to the ionosphere for early-phase research projects and student-led projects
-  - As a teaching tool for Ionospheric Electrodynamics at the graduate or undergraduate level
+  - :seedling: The `growin` software package (in development) uses the output from `sami2py` to calculate Rayleigh-Taylor Instability growth rates for a given ionosphere
+  - :interrobang: We have spoken to several researchers interested in looking at modifications to the ionosphere for early-phase research projects and student-led projects
+  - :mortar_board: As a teaching tool for Ionospheric Electrodynamics at the graduate or undergraduate level
 
 Onwards to [AUL2](AUL2)
