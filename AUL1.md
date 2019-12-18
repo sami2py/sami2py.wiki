@@ -17,4 +17,6 @@ Basic research is documented
   - :interrobang: We have spoken to several researchers interested in looking at modifications to the ionosphere for early-phase research projects and student-led projects
   - :mortar_board: As a teaching tool for Ionospheric Electrodynamics at the graduate or undergraduate level
 
+After AUL1, the AULs for this project will branch based on the user-base (hereafter identified with the unique emoji)
+
 Onwards to [AUL2](AUL2)
