@@ -1,6 +1,6 @@
 AUL2: Establishment of users and their requirements for a specific application
 
-Decide on specific users (branching AULs)
+Decide on specific users (branching AULs, each with a unique emoji for tracking)
 - `growin` :seedling:
 - Early phase ionospheric research :interrobang:
 - Teaching tool for students :mortar_board:
