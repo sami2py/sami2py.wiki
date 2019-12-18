@@ -6,3 +6,5 @@ Decide on specific users (branching AULs)
 - Teaching tool for students
 
 Need to set up a mailing list like scipy: https://scipy.org/scipylib/mailing-lists.html
+
+Back to [AUL1](AUL1) | Onwards to [AUL3](AUL3)
