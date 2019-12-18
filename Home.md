@@ -1,3 +1,3 @@
 Welcome to the sami2py wiki!
 
-[AUL documentation](AUL docs)
+[AUL documentation](AUL_docs)
