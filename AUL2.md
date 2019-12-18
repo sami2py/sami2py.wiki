@@ -13,7 +13,7 @@ Documentation of progress
   - Need to set up a mailing list like scipy: https://scipy.org/scipylib/mailing-lists.html 
 
 - Project Definition
- - :seedling: The project needs to be able to provide output ion and neutral densities and temperatures, along with the driving electric fields and winds, suitable for use in field-integrated calculations of the Rayleigh-Taylor Instability growth rate 
+  - :seedling: The project needs to be able to provide output ion and neutral densities and temperatures, along with the driving electric fields and winds, suitable for use in field-integrated calculations of the Rayleigh-Taylor Instability growth rate 
 
 Back to [AUL1](AUL1) | Onwards to [AUL3](AUL3)
 
