@@ -2,7 +2,7 @@ AUL2: Establishment of users and their requirements for a specific application
 
 [Full Tracking](https://github.com/sami2py/sami2py/projects/4)
 
-Documentation of progress :point_down::point_down::point_down:
+Documentation of progress :point_down:
 
 - Decide on specific users (branching AULs, each with a unique emoji for tracking)
   - `growin` :seedling:
