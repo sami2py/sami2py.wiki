@@ -14,7 +14,7 @@ Basic research is documented
 
 - Potential interested users are identified
   - :seedling: The `growin` software package (in development) uses the output from `sami2py` to calculate Rayleigh-Taylor Instability growth rates for a given ionosphere
-  - :interrobang: We have spoken to several researchers interested in looking at modifications to the ionosphere for early-phase research projects and student-led projects
+  - :telescope: We have spoken to several researchers interested in looking at modifications to the ionosphere for early-phase research projects and student-led projects
   - :mortar_board: As a teaching tool for Ionospheric Electrodynamics at the graduate or undergraduate level
 
 After AUL1, the AULs for this project will branch based on the user-base (hereafter identified with the unique emoji)
