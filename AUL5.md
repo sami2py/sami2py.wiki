@@ -4,18 +4,13 @@ AUL2: Establishment of users and their requirements for a specific application
 
 Demonstration in a relevant context
 
-- Reported on project's viability and improvement upon the state of the art via ...
-  - :interrobang:
-  - :seedling:
-  - :mortar_board:
+:interrobang: :seedling: (Both at same stage, different requirements)
+- Reported on project's viability and improvement upon the state of the art via github, publication
+  - Submission to JSWSC in progress
 - Application components are integrated into a functioning application system
-  - :interrobang:
-  - :seedling:
-  - :mortar_board:
+  - github badges
 - The project is shown to work in the relevant context and within operating parameters
-  - :interrobang:
-  - :seedling:
-  - :mortar_board:
+  - github badges
 
 Back to [AUL4](AUL4) | Onwards to [AUL6](AUL6)
 
