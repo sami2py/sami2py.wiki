@@ -22,6 +22,8 @@ Documentation of progress :point_down:
   - :seedling: 
     - All requirements for :interrobang:
     - Provide output ion and neutral densities and temperatures, along with the driving electric fields and winds, suitable for use in field-integrated calculations of the Rayleigh-Taylor Instability growth rate 
+  - :mortar_board:
+    - Need to work with educators to determine specific needs different from above requirements
 
 - Project metrics
   - :interrobang: :seedling:
