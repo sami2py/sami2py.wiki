@@ -5,21 +5,23 @@ AUL2: Establishment of users and their requirements for a specific application
 Documentation of progress :point_down:
 
 - Decide on specific users (branching AULs, each with a unique emoji for tracking)
-  - `growin` :seedling:
   - Early phase ionospheric research :interrobang:
+  - `growin` :seedling:
   - Teaching tool for students :mortar_board:
 
-- Periodic Communication with users (same for all users: :seedling: :interrobang: :mortar_board:)
+- Periodic Communication with users (same for all users: :interrobang: :seedling: :mortar_board:)
   - Need to set up a mailing list like scipy: https://scipy.org/scipylib/mailing-lists.html 
 
 - Project Definition
-  - :seedling: The project needs to be able to provide output ion and neutral densities and temperatures, along with the driving electric fields and winds, suitable for use in field-integrated calculations of the Rayleigh-Taylor Instability growth rate 
   - :interrobang: The project needs to be able to 
     - Generate a 2-D ionospheric slice in the geomagnetic plane.  
     - Allow the user ease of access to modify and change out available empirical models via python keywords.
     - Archive model runs for a user to access later, including code commit hash.
     - Load and return the resultant modeled ionosphere via an `xarray` object.
     - Do so consistently under a variety of possible computer configurations.
+  - :seedling: 
+    - All requirements for :interrobang:
+    - Provide output ion and neutral densities and temperatures, along with the driving electric fields and winds, suitable for use in field-integrated calculations of the Rayleigh-Taylor Instability growth rate 
 
 - Project metrics
   - :interrobang: :seedling:
