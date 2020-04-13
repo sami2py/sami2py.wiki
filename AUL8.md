@@ -17,6 +17,9 @@ Validation in relevant "real world" environment
   - :seedling:
   - :mortar_board:
 - User documentation and training completed
+  - :interrobang:
+  - :seedling:
+  - :mortar_board:
 
 Back to [AUL7](AUL7) | Onwards to [AUL9](AUL9)
 
