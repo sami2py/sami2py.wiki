@@ -4,6 +4,7 @@ AUL3: Assess viability of concept and current state of the art
 - Application, user, metrics, and requirements disseminated via github
   - See [AUL2](AUL2)
 - All components of the project have been deemed viable and feasible
+  - Preliminary plots and applications to the `growin` model are successful
 - Characterization of the baseline performance and limitations have been completed
   - Linux/Mac build: [![Build Status](https://travis-ci.com/sami2py/sami2py.svg?branch=master)](https://travis-ci.com/sami2py/sami2py)
   - Windows Build: [![Build status](https://ci.appveyor.com/api/projects/status/j36b7x15e2nu1884?svg=true)](https://ci.appveyor.com/project/jklenzing/sami2py)
