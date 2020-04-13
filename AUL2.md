@@ -22,8 +22,10 @@ Documentation of progress :point_down:
     - Do so consistently under a variety of possible computer configurations.
 
 - Project metrics
-  - :interrobang:
-    - Code coverage of >95% for unit tests under python 3.6+
+  - :interrobang: :seedling:
+    - Unit tests capturing above requirement under mac/linux and windows configurations via continuous integration for python versions compatible with NEP 029
+    - Code coverage of >95% for unit tests
+    - Documentation consistent with Python in Heliophysics Community (PyHC) Standards.
 
 Back to [AUL1](AUL1) | Onwards to [AUL3](AUL3)
 
