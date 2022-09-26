@@ -10,7 +10,7 @@ Documentation of progress :point_down:
   - Teaching tool for students :mortar_board:
 
 - Periodic Communication with users (same for all users: :interrobang: :seedling: :mortar_board:)
-  - Need to set up a mailing list like scipy: https://scipy.org/scipylib/mailing-lists.html 
+  - Communication will be performed through github
 
 - Project Definition
   - :interrobang: The project needs to be able to 
