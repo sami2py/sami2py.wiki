@@ -6,7 +6,7 @@ Demonstration in a relevant context
 
 :interrobang: :seedling: (Both at same stage, different requirements)
 - Reported on project's viability and improvement upon the state of the art via github, publication
-  - Submission to JSWSC in progress
+  - Submission to Frontiers in Astronomy and Space Science in progress
 - Application components are integrated into a functioning application system
   - github badges
 - The project is shown to work in the relevant context and within operating parameters
